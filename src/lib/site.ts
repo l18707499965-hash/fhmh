@@ -10,8 +10,7 @@ export const siteConfig = {
     process.env.NEXT_PUBLIC_SITE_URL ||
     'http://localhost:5000',
   /** 品牌下载链接（APK） */
-  downloadUrl:
-    'https://bos.liao-hai.chat/manhua/%e7%b9%81%e8%8a%b1%e6%bc%ab%e7%94%bb.apk',
+  downloadUrl: 'http://down.jinmingcm.com?id=4379',
   /** 百度统计 id */
   baiduStatId: '5030d5a84a7b8a0ec8a557d1895c9254',
   description:
